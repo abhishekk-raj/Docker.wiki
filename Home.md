@@ -1,3 +1,5 @@
 <img src="https://images.unsplash.com/photo-1605745341112-85968b19335b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=300" >
 
 # Welcome to the Docker wiki!
+
+The Docker GitHub Wiki is a comprehensive resource for developers and system administrators who want to learn more about Docker and how to use it effectively. The wiki contains a wealth of information on topics such as Docker installation, configuration, and usage, as well as best practices and troubleshooting tips. It also includes examples of Docker applications and images that have been tested and verified by the Docker community. Whether you are new to Docker or an experienced user, the Docker GitHub Wiki is a valuable resource that can help you get the most out of this powerful containerization technology.
